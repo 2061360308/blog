@@ -36,7 +36,7 @@
     "hexo-theme-shokax": "^0.4.2",
     "hexo-util": "3.2.0",
     "instantsearch.js": "4.64.2",
-    "js-yaml": "4.1.0",
+    "js-yaml": "5.2.1",
     "mouse-firework": "0.0.5",
     "quicklink": "2.3.0",
     "theme-shokax-anime": "0.0.6",
